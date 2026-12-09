@@ -58,6 +58,9 @@ public class Exp56_1 {
 		recipeList.add(recipe4); 
 		
 		recipeList.add(new Ingredient("牛乳", 150)); 
+		recipeList.add(new Ingredient("にんにく",1000));
+		recipeList.add(new Ingredient("ワイン",50000));
+		
 		
 		System.out.println(recipeList);
 		
